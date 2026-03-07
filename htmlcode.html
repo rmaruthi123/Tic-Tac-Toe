@@ -3,32 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tic Tac Toe</title>
-    <link rel="stylesheet" href="stylesheet.css">
+    <title>Rock Paper Scissor</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="msg-container hide">
-        <p id="msg">Winner</p>
-        <button id="new-btn">New Game</button>
-    </div>
-    <main>
-        <h1>Tic Tac Toe Game</h1>
-    <div class="container">
-        <div class="game">
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
-            <button class="box"></button>
+    
+    <h1>Rock Paper Scissor</h1>
 
+    <div class="choices">
+        <div class="choice" id="Rock">
+            <img src="./images/Rock img.png">
+        </div>
+        <div class="choice" id="Paper">
+            <img src="./images/Paper img.png">
+        </div>
+        <div class="choice" id="Scissor">
+            <img src="./images/Scissor img.png">
         </div>
     </div>
-    <button id="reset-btn">Reset Game</button>
-    </main>
-    <script src="app.js"></script>
+    <div class="score-board">
+        <div class="score" >
+           <p id="user-score">0</p>
+           <p>You</p>  
+        </div>
+        <div class="score" >
+            <p id="comp-score">0</p>
+           <p>Computer</p>  
+        </div>
+    </div>
+    <div class="msg-container">
+        <p id="msg">Play your move</p>
+    </div>
+    <script src="jscode.js"></script>
 </body>
 </html>
